@@ -1,7 +1,7 @@
-/* Dearly : fonctionne même avec une connexion faible, et s'installe comme une appli.
+/* Orgaly : fonctionne même avec une connexion faible, et s'installe comme une appli.
  * Pages : réseau d'abord (toujours la dernière version), copie de secours si hors ligne.
  * Fichiers de l'appli (scripts, polices, images, musiques) : copie locale d'abord. */
-const CACHE = 'dearly-v1';
+const CACHE = 'orgaly-v1';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './favicon.svg'];
 
 self.addEventListener('install', (e) => {
