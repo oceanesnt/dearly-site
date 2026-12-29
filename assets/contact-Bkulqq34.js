@@ -1,0 +1,1 @@
+function e(e){let t=e.trim(),n=t.replace(/\D/g,``);return t.startsWith(`+`)?n:n.startsWith(`00`)?n.slice(2):n.startsWith(`0`)&&n.length===10?`33`+n.slice(1):n}var t=e=>`tel:${e.replace(/[^\d+]/g,``)}`,n=e=>`sms:${e.replace(/[^\d+]/g,``)}`,r=t=>`https://wa.me/${e(t)}`,i=e=>`mailto:${e.trim()}`;export{r as a,t as i,i as n,n as r,e as t};
