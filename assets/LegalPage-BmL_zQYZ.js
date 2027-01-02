@@ -1,4 +1,4 @@
-import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{n as t,t as n}from"./jsx-runtime-BjLx7v8f.js";import{K as r,Y as i}from"./index-BonxXkG-.js";import{t as a}from"./Icon-DnAjdkZm.js";var o=e(t(),1),s={appName:`Orgaly`,siteUrl:`https://oceanesnt.github.io/dearly-site/`,owner:`[NOM PRÉNOM]`,address:`[ADRESSE POSTALE DE L’ENTREPRISE]`,siret:`[NUMÉRO SIRET]`,email:`[ADRESSE E-MAIL DE CONTACT]`,phone:`[NUMÉRO DE TÉLÉPHONE]`,mediator:`[NOM DU MÉDIATEUR], [ADRESSE], [SITE INTERNET DU MÉDIATEUR]`,updated:`[DATE]`},c=`## Mentions légales
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{n as t,t as n}from"./jsx-runtime-BjLx7v8f.js";import{K as r,Y as i}from"./index-CWOD38C_.js";import{t as a}from"./Icon-DnAjdkZm.js";var o=e(t(),1),s={appName:`Orgaly`,siteUrl:`https://oceanesnt.github.io/dearly-site/`,owner:`[NOM PRÉNOM]`,address:`[ADRESSE POSTALE DE L’ENTREPRISE]`,siret:`[NUMÉRO SIRET]`,email:`osntapp@gmail.com`,phone:`[NUMÉRO DE TÉLÉPHONE]`,mediator:`[NOM DU MÉDIATEUR], [ADRESSE], [SITE INTERNET DU MÉDIATEUR]`,updated:`[DATE]`},c=`## Mentions légales
 
 *Dernière mise à jour : ${s.updated}*
 
