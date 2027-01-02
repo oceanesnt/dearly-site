@@ -1,19 +1,19 @@
-import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{n as t,t as n}from"./jsx-runtime-BjLx7v8f.js";import{K as r,Y as i}from"./index-CWOD38C_.js";import{t as a}from"./Icon-DnAjdkZm.js";var o=e(t(),1),s={appName:`Orgaly`,siteUrl:`https://oceanesnt.github.io/dearly-site/`,owner:`[NOM PRÉNOM]`,address:`[ADRESSE POSTALE DE L’ENTREPRISE]`,siret:`[NUMÉRO SIRET]`,email:`osntapp@gmail.com`,phone:`[NUMÉRO DE TÉLÉPHONE]`,mediator:`[NOM DU MÉDIATEUR], [ADRESSE], [SITE INTERNET DU MÉDIATEUR]`,updated:`[DATE]`},c=`## Mentions légales
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{n as t,t as n}from"./jsx-runtime-BjLx7v8f.js";import{K as r,Y as i}from"./index-BKgUUIDu.js";import{t as a}from"./Icon-DnAjdkZm.js";var o=e(t(),1),s={owner:`Océane SAUVANET, EI`,address:`41 route de Chatou, 78420 Carrières-sur-Seine`,siret:`942 655 333 00014`,phone:`06 25 47 17 81`},c={appName:`Orgaly`,siteUrl:`https://oceanesnt.github.io/dearly-site/`,owner:s.owner,address:s.address,siret:s.siret,email:`osntapp@gmail.com`,phone:s.phone,mediator:`[NOM DU MÉDIATEUR], [ADRESSE], [SITE INTERNET DU MÉDIATEUR]`,updated:`2 janvier 2027`},l=`## Mentions légales
 
-*Dernière mise à jour : ${s.updated}*
+*Dernière mise à jour : ${c.updated}*
 
 ### Éditeur
 
-Le site et l’application ${s.appName}, accessibles à l’adresse ${s.siteUrl}, sont édités par :
+Le site et l’application ${c.appName}, accessibles à l’adresse ${c.siteUrl}, sont édités par :
 
-- ${s.owner} EI, entrepreneur individuel (micro-entreprise)
-- Adresse : ${s.address}
-- SIRET : ${s.siret}
-- E-mail : ${s.email}
-- Téléphone : ${s.phone}
+- ${c.owner} EI, entrepreneur individuel (micro-entreprise)
+- Adresse : ${c.address}
+- SIRET : ${c.siret}
+- E-mail : ${c.email}
+- Téléphone : ${c.phone}
 - TVA non applicable, article 293 B du Code général des impôts.
 
-**Directrice de la publication** : ${s.owner}.
+**Directrice de la publication** : ${c.owner}.
 
 ### Hébergement
 
@@ -23,19 +23,19 @@ Les données des comptes et des événements sont stockées par **Supabase, Inc.
 
 ### Propriété intellectuelle
 
-Le nom, le logo, les textes, les modèles de faire-part, les illustrations et le code de ${s.appName} sont protégés. Toute reproduction sans autorisation est interdite.
+Le nom, le logo, les textes, les modèles de faire-part, les illustrations et le code de ${c.appName} sont protégés. Toute reproduction sans autorisation est interdite.
 
 Les contenus que vous ajoutez (textes, photos, documents) restent les vôtres. Vous nous autorisez uniquement à les héberger et à les afficher pour faire fonctionner le service, par exemple montrer votre photo à vos invités sur votre faire-part.
 
 ### Contact
 
-Pour toute question ou réclamation : ${s.email}.`,l=`## Conditions générales de vente
+Pour toute question ou réclamation : ${c.email}.`,u=`## Conditions générales de vente
 
-*Dernière mise à jour : ${s.updated}*
+*Dernière mise à jour : ${c.updated}*
 
 ### 1. Qui sommes-nous
 
-Les présentes conditions s’appliquent à tout achat sur ${s.appName} (« l’application »), service édité par ${s.owner} EI, ${s.address}, SIRET ${s.siret}, ${s.email} (« nous »). Elles s’adressent aux particuliers (« vous »).
+Les présentes conditions s’appliquent à tout achat sur ${c.appName} (« l’application »), service édité par ${c.owner} EI, ${c.address}, SIRET ${c.siret}, ${c.email} (« nous »). Elles s’adressent aux particuliers (« vous »).
 
 ### 2. Le service
 
@@ -70,7 +70,7 @@ En principe, vous disposez de **14 jours** après l’achat pour vous rétracter
 
 Les fonctionnalités achetées sont toutefois débloquées **immédiatement** après le paiement. Avant de payer, vous êtes donc invité à cocher une case par laquelle vous demandez cet accès immédiat et reconnaissez perdre votre droit de rétractation (article L221-28 du Code de la consommation). Vous en recevez la confirmation par e-mail.
 
-Si nous n’avons pas recueilli ce consentement, vous conservez votre droit de rétractation : écrivez-nous à ${s.email} dans les 14 jours, et nous vous remboursons sous 14 jours par le même moyen de paiement.
+Si nous n’avons pas recueilli ce consentement, vous conservez votre droit de rétractation : écrivez-nous à ${c.email} dans les 14 jours, et nous vous remboursons sous 14 jours par le même moyen de paiement.
 
 ### 7. Garanties
 
@@ -90,9 +90,9 @@ Nous pouvons suspendre un compte en cas d’usage frauduleux ou contraire à la 
 
 ### 10. Réclamations et médiation
 
-Pour toute réclamation, écrivez-nous d’abord à ${s.email}.
+Pour toute réclamation, écrivez-nous d’abord à ${c.email}.
 
-Si aucune solution n’est trouvée, vous pouvez recourir gratuitement au médiateur de la consommation : ${s.mediator}.
+Si aucune solution n’est trouvée, vous pouvez recourir gratuitement au médiateur de la consommation : ${c.mediator}.
 
 ### 11. Modification des conditions
 
@@ -100,15 +100,15 @@ Nous pouvons modifier ces conditions. Les conditions applicables à votre achat 
 
 ### 12. Droit applicable
 
-Ces conditions sont soumises au droit français. En cas de litige, vous pouvez saisir le tribunal de votre lieu de domicile ou de notre siège.`,u=`## Politique de confidentialité
+Ces conditions sont soumises au droit français. En cas de litige, vous pouvez saisir le tribunal de votre lieu de domicile ou de notre siège.`,d=`## Politique de confidentialité
 
-*Dernière mise à jour : ${s.updated}*
+*Dernière mise à jour : ${c.updated}*
 
 Vos données servent uniquement à faire fonctionner l’application : nous ne les vendons pas, ne faisons pas de publicité et n’utilisons aucun outil de mesure d’audience.
 
 ### Responsable du traitement
 
-${s.owner} EI, ${s.address}, ${s.email}.
+${c.owner} EI, ${c.address}, ${c.email}.
 
 ### Données traitées, pourquoi et sur quelle base
 
@@ -160,7 +160,7 @@ Stripe agit aussi en son nom propre pour la lutte contre la fraude ; sa propre p
 
 ### Vos droits
 
-Vous pouvez accéder à vos données, les corriger, les supprimer, les récupérer, limiter leur utilisation ou vous y opposer. Vous pouvez supprimer votre compte vous-même depuis Réglages > Mon compte. Pour le reste, écrivez à ${s.email} ; nous répondons sous un mois. Un invité peut exercer les mêmes droits auprès de nous ou de la personne qui l’a invité.
+Vous pouvez accéder à vos données, les corriger, les supprimer, les récupérer, limiter leur utilisation ou vous y opposer. Vous pouvez supprimer votre compte vous-même depuis Réglages > Mon compte. Pour le reste, écrivez à ${c.email} ; nous répondons sous un mois. Un invité peut exercer les mêmes droits auprès de nous ou de la personne qui l’a invité.
 
 Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir la CNIL ([cnil.fr](https://www.cnil.fr)).
 
@@ -178,5 +178,5 @@ Connexions chiffrées, mots de passe jamais stockés en clair, accès aux donné
 
 ### Modifications
 
-Nous vous préviendrons dans l’application en cas de changement important de cette politique.`,d=n(),f={"mentions-legales":c,cgv:l,confidentialite:u};function p(e){let t=[],n=/\*\*([^*]+)\*\*|\*([^*]+)\*|\[([^\]]+)\]\((https?:\/\/[^)]+)\)|(\[[^\]]+\])/g,r=0,i,a=0;for(;i=n.exec(e);)i.index>r&&t.push(e.slice(r,i.index)),i[1]?t.push((0,d.jsx)(`strong`,{children:p(i[1])},a++)):i[2]?t.push((0,d.jsx)(`em`,{children:p(i[2])},a++)):i[3]?t.push((0,d.jsx)(`a`,{href:i[4],target:`_blank`,rel:`noreferrer`,children:i[3]},a++)):i[5]&&t.push((0,d.jsx)(`mark`,{children:i[5]},a++)),r=n.lastIndex;return r<e.length&&t.push(e.slice(r)),t}function m({source:e}){let t=e.trim().split(/\n{2,}/);return(0,d.jsx)(d.Fragment,{children:t.map((e,t)=>{let n=e.split(`
-`);if(e.startsWith(`## `))return(0,d.jsx)(`h1`,{className:`title`,children:e.slice(3)},t);if(e.startsWith(`### `))return(0,d.jsx)(`h2`,{className:`legal-h`,children:e.slice(4)},t);if(n.every(e=>e.startsWith(`- `)))return(0,d.jsx)(`ul`,{children:n.map((e,t)=>(0,d.jsx)(`li`,{children:p(e.slice(2))},t))},t);if(n[0].startsWith(`|`)){let[e,...r]=n.filter(e=>!/^\|\s*-/.test(e)).map(e=>e.split(`|`).slice(1,-1).map(e=>e.trim()));return(0,d.jsx)(`div`,{className:`scroll`,children:(0,d.jsxs)(`table`,{className:`legal-table`,children:[(0,d.jsx)(`thead`,{children:(0,d.jsx)(`tr`,{children:e.map((e,t)=>(0,d.jsx)(`th`,{children:p(e)},t))})}),(0,d.jsx)(`tbody`,{children:r.map((t,n)=>(0,d.jsx)(`tr`,{children:t.map((t,n)=>(0,d.jsx)(`td`,{"data-label":e[n],children:p(t)},n))},n))})]})},t)}return(0,d.jsx)(`p`,{children:n.map((e,t)=>(0,d.jsxs)(o.Fragment,{children:[t>0&&(0,d.jsx)(`br`,{}),p(e)]},t))},t)})})}function h({slug:e}){let t=i();return(0,o.useEffect)(()=>{window.scrollTo(0,0)},[e]),(0,d.jsx)(`main`,{className:`legal`,children:(0,d.jsxs)(`div`,{className:`legal-wrap`,children:[(0,d.jsxs)(`button`,{type:`button`,className:`back`,onClick:()=>window.history.length>1?t(-1):t(`/`),children:[(0,d.jsx)(a,{name:`back`,size:20}),` Retour`]}),(0,d.jsx)(`article`,{className:`legal-text`,children:(0,d.jsx)(m,{source:f[e]})}),(0,d.jsx)(g,{})]})})}function g(){return(0,d.jsxs)(`nav`,{className:`legal-links`,"aria-label":`Informations légales`,children:[(0,d.jsx)(r,{to:`/mentions-legales`,children:`Mentions légales`}),(0,d.jsx)(r,{to:`/cgv`,children:`CGV`}),(0,d.jsx)(r,{to:`/confidentialite`,children:`Confidentialité`})]})}export{g as LegalLinks,h as LegalPage};
+Nous vous préviendrons dans l’application en cas de changement important de cette politique.`,f=n(),p={"mentions-legales":l,cgv:u,confidentialite:d};function m(e){let t=[],n=/\*\*([^*]+)\*\*|\*([^*]+)\*|\[([^\]]+)\]\((https?:\/\/[^)]+)\)|(\[[^\]]+\])/g,r=0,i,a=0;for(;i=n.exec(e);)i.index>r&&t.push(e.slice(r,i.index)),i[1]?t.push((0,f.jsx)(`strong`,{children:m(i[1])},a++)):i[2]?t.push((0,f.jsx)(`em`,{children:m(i[2])},a++)):i[3]?t.push((0,f.jsx)(`a`,{href:i[4],target:`_blank`,rel:`noreferrer`,children:i[3]},a++)):i[5]&&t.push((0,f.jsx)(`mark`,{children:i[5]},a++)),r=n.lastIndex;return r<e.length&&t.push(e.slice(r)),t}function h({source:e}){let t=e.trim().split(/\n{2,}/);return(0,f.jsx)(f.Fragment,{children:t.map((e,t)=>{let n=e.split(`
+`);if(e.startsWith(`## `))return(0,f.jsx)(`h1`,{className:`title`,children:e.slice(3)},t);if(e.startsWith(`### `))return(0,f.jsx)(`h2`,{className:`legal-h`,children:e.slice(4)},t);if(n.every(e=>e.startsWith(`- `)))return(0,f.jsx)(`ul`,{children:n.map((e,t)=>(0,f.jsx)(`li`,{children:m(e.slice(2))},t))},t);if(n[0].startsWith(`|`)){let[e,...r]=n.filter(e=>!/^\|\s*-/.test(e)).map(e=>e.split(`|`).slice(1,-1).map(e=>e.trim()));return(0,f.jsx)(`div`,{className:`scroll`,children:(0,f.jsxs)(`table`,{className:`legal-table`,children:[(0,f.jsx)(`thead`,{children:(0,f.jsx)(`tr`,{children:e.map((e,t)=>(0,f.jsx)(`th`,{children:m(e)},t))})}),(0,f.jsx)(`tbody`,{children:r.map((t,n)=>(0,f.jsx)(`tr`,{children:t.map((t,n)=>(0,f.jsx)(`td`,{"data-label":e[n],children:m(t)},n))},n))})]})},t)}return(0,f.jsx)(`p`,{children:n.map((e,t)=>(0,f.jsxs)(o.Fragment,{children:[t>0&&(0,f.jsx)(`br`,{}),m(e)]},t))},t)})})}function g({slug:e}){let t=i();return(0,o.useEffect)(()=>{window.scrollTo(0,0)},[e]),(0,f.jsx)(`main`,{className:`legal`,children:(0,f.jsxs)(`div`,{className:`legal-wrap`,children:[(0,f.jsxs)(`button`,{type:`button`,className:`back`,onClick:()=>window.history.length>1?t(-1):t(`/`),children:[(0,f.jsx)(a,{name:`back`,size:20}),` Retour`]}),(0,f.jsx)(`article`,{className:`legal-text`,children:(0,f.jsx)(h,{source:p[e]})}),(0,f.jsx)(_,{})]})})}function _(){return(0,f.jsxs)(`nav`,{className:`legal-links`,"aria-label":`Informations légales`,children:[(0,f.jsx)(r,{to:`/mentions-legales`,children:`Mentions légales`}),(0,f.jsx)(r,{to:`/cgv`,children:`CGV`}),(0,f.jsx)(r,{to:`/confidentialite`,children:`Confidentialité`})]})}export{_ as LegalLinks,g as LegalPage};
